@@ -1,0 +1,20 @@
+{
+  "packages": [
+    { "id": "1", "provider": "Telkomsel", "name": "Internet OMG! 10GB", "quota": 10, "price": 52000, "description": "10GB Kuota Utama + 2GB YouTube", "isPopular": true },
+    { "id": "2", "provider": "Indosat", "name": "Freedom 24GB", "quota": 24, "price": 75000, "description": "24GB Kuota Utama, 24 Jam", "isPopular": false },
+    { "id": "3", "provider": "XL", "name": "Xtra Combo 30GB", "quota": 30, "price": 89000, "description": "15GB Utama + 15GB Malam", "isPopular": true },
+    { "id": "4", "provider": "Telkomsel", "name": "Combo Sakti 45GB", "quota": 45, "price": 120000, "description": "Full Kuota 30 Hari", "isPopular": true },
+    { "id": "5", "provider": "Indosat", "name": "Freedom Daily 7GB", "quota": 7, "price": 25000, "description": "1GB per hari selama 7 hari", "isPopular": false },
+    { "id": "6", "provider": "XL", "name": "Xtra Hotrod 5GB", "quota": 5, "price": 30000, "description": "Kuota Utama 5GB", "isPopular": false },
+    { "id": "7", "provider": "Telkomsel", "name": "Weekly 5GB", "quota": 5, "price": 28000, "description": "Kuota 7 Hari", "isPopular": false },
+    { "id": "8", "provider": "Indosat", "name": "Freedom 100GB", "quota": 100, "price": 250000, "description": "Kuota Sultan 30 Hari", "isPopular": true },
+    { "id": "9", "provider": "XL", "name": "Xtra Unlimited", "quota": 50, "price": 150000, "description": "Unlimited Apps + 50GB Utama", "isPopular": true },
+    { "id": "10", "provider": "Telkomsel", "name": "Halo+ 20GB", "quota": 20, "price": 100000, "description": "Khusus Pascabayar", "isPopular": false },
+    { "id": "11", "provider": "Indosat", "name": "Freedom Mini 1GB", "quota": 1, "price": 5000, "description": "Berlaku 1 hari", "isPopular": false },
+    { "id": "12", "provider": "XL", "name": "Xtra Kuota 2GB", "quota": 2, "price": 10000, "description": "Add-on kuota", "isPopular": false }
+  ],
+  "transactions": [],
+  "users": [
+    { "id": "1", "username": "admin", "password": "password123", "name": "Fachri" }
+  ]
+}
